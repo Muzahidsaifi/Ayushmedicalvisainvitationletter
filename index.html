@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <title>La Pino’z Pizza</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <!-- nav-bar saifi start -->
+
+  <section class="bg-white">
+    <nav class="navbar container-fluid px-lg-5 d-flex justify-content-between align-items-center navbar-custom">
+      <a class="navbar-brand mb-0" href="#">
+        <img src="./img/logo-5-1741123420.png" alt="Logo">
+      </a>
+      <div class="phone-number d-flex align-items-center">
+        <a href="tel:+919876543210" class="text-decoration-none text-white fw-semibold fs-6">
+          📞 +91-9876543210
+        </a>
+      </div>
+    </nav>
+  </section>
+
+  <!-- nav-bar saifi END -->
+
+
+  <!-- Hero-section Saifi Start -->
+
+  <section class="hero-section">
+    <div class="hero ">
+      <div class="container">
+        <h1>Your Birthday, Your Pizza Party!</h1>
+        <p class="mt-3">Make your special day unforgettable at <strong>La Pino’z Sector 32A</strong> –
+          Ludhiana’s coolest party spot!<br>
+          Fresh pizzas, endless fun, and a hall just for you & your friends – up to 50 guests!</p>
+        <div class="col-12 text-center">
+
+          <!-- Button to trigger the modal -->
+          <button type="button" class="btn submit-btn" data-bs-toggle="modal" data-bs-target="#partyModal">Book Your
+            Party Now</button>
+
+          <!-- Modal -->
+          <div class="modal fade" id="partyModal" tabindex="-1" aria-labelledby="partyModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title text-danger" id="partyModalLabel">Book Your Party</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  <form id="partyForm" method="post">
+
+                    <div class="mb-3">
+                      <input type="text" placeholder="Name" class="form-control" id="name" name="Name" required>
+                    </div>
+
+                    <div class="mb-3">
+                      <input type="text" placeholder="Phone Number" class="form-control" id="number" name="Number"
+                        required>
+                    </div>
+
+                    <div class="mb-3">
+                      <input type="date" placeholder="Event Date" class="form-control" id="dateEvent" name="DateEvent"
+                        required>
+                    </div>
+
+                    <div class="mb-3">
+                      <input type="number" placeholder="Number of Guests" class="form-control" id="numberGuest"
+                        name="NumberGuest" required>
+                    </div>
+
+                    <div class="mb-3">
+                      <textarea class="form-control" id="comment" name="Comment" placeholder="Comment"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn submit-btn">Submit</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Hero-section Saifi END -->
+
+
+  <!-- Benefits Section Saifi Start  -->
+
+  <section class="container py-4">
+    <h2 class="section-title">Because every birthday deserves the cheesiest celebration! </h2>
+    <p class="section-subtitle">Celebrate with the best — we make it unforgettable!</p>
+
+    <div class="row justify-content-center g-4">
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <article tabindex="0" class="celebrate-card" style="animation-delay: 0s;">
+          <div class="celebrate-icon"><i class="fa-solid fa-cake-candles"></i></div>
+          <h3 class="celebrate-title">Dedicated Party Hall</h3>
+          <p class="celebrate-desc">Comfortably hosts up to 50 people.</p>
+        </article>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <article tabindex="0" class="celebrate-card" style="animation-delay: 0.2s;">
+          <div class="celebrate-icon"><i class="fa-solid fa-pizza-slice"></i></div>
+          <h3 class="celebrate-title">Irresistible Pizzas</h3>
+          <p class="celebrate-desc">Loaded with cheese, baked fresh.</p>
+        </article>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <article tabindex="0" class="celebrate-card" style="animation-delay: 0.4s;">
+          <div class="celebrate-icon"><i class="fa-solid fa-glass-cheers"></i></div>
+          <h3 class="celebrate-title">All-in-One Packages</h3>
+          <p class="celebrate-desc">Pizza, pasta, garlic bread & drinks included.</p>
+        </article>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <article tabindex="0" class="celebrate-card" style="animation-delay: 0.6s;">
+          <div class="celebrate-icon"><i class="fa-solid fa-map-marker-alt"></i></div>
+          <h3 class="celebrate-title">Perfect Location</h3>
+          <p class="celebrate-desc">Right in Sector 32A, Chandigarh Road, Ludhiana.</p>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Benefits Section Saifi Start  -->
+
+
+
+  <!-- party-section saifi Start  -->
+
+  <section class="party-section py-2">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2> Our Party Packages</h2>
+        <h4>Choose Your Perfect Feast! @ ₹300 Per Person Only</h4>
+        <p class="lead">Perfect for Birthdays, Office Parties, and Celebrations!</p>
+      </div>
+
+
+
+      <div class="text-center mt-5">
+        <h5 class="mb-4"> Contact Us to Reserve Your Date </h5>
+        <!-- <a href="tel:+919999999999" class="btn btn-danger btn-lg cta-btn">📞 Call Us </a> -->
+        <div class="col-12 text-center">
+          <button type="button" class="btn submit-btn" data-bs-toggle="modal" data-bs-target="#partyModal">Contact Us
+            Today</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- party-section saifi END -->
+
+
+
+  <!-- Perfect For More Than Just Birthdays saifi start -->
+
+  <section class="py-5 bg-light" id="perfect-for">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-danger">Perfect For More Than Just Birthdays</h2>
+      <p class="text-muted">Whatever the occasion, we make it deliciously unforgettable!</p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Card 1 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center p-4 bg-white shadow rounded-4 h-100 border-top border-4 border-warning">
+          <div class="mb-3">
+            <img src="./img/Birthday Parties.jpg" alt="Birthday Pizza" class="perfect-card-img">
+          </div>
+          <h5 class="fw-semibold mb-2">Birthday Parties</h5>
+          <p class="text-muted small">Perfect for kids, teens & surprise parties.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center p-4 bg-white shadow rounded-4 h-100 border-top border-4 border-pink">
+          <div class="mb-3">
+            <img src="./img/Kitty-Parties.jpg" alt="Kitty Pizza" class="perfect-card-img">
+          </div>
+          <h5 class="fw-semibold mb-2">Kitty Parties</h5>
+          <p class="text-muted small">Chit-chat, chill & cheesy bites with your gang.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center p-4 bg-white shadow rounded-4 h-100 border-top border-4 border-primary">
+          <div class="mb-3">
+            <img src="./img/ofce-pizza.jpg" alt="Office Pizza" class="perfect-card-img">
+          </div>
+          <h5 class="fw-semibold mb-2">Office Gatherings</h5>
+          <p class="text-muted small">Host your meetings or team lunches with pizza flair.</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center p-4 bg-white shadow rounded-4 h-100 border-top border-4 border-success">
+          <div class="mb-3">
+            <img src="./img/Pizza-Party-1.jpg" alt="Private Pizza" class="perfect-card-img">
+          </div>
+          <h5 class="fw-semibold mb-2">Private Events</h5>
+          <p class="text-muted small">Celebrate your own way — we serve with a smile!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-4" style="background: #5a4244;">
+  <div class="container text-center">
+    <h3 class="text-white mb-3 fw-bold">Have Questions or Need More Info?</h3>
+    <div class="col-12 text-center">
+      <button type="button" class="btn submit-btn" data-bs-toggle="modal" data-bs-target="#partyModal">
+        Enquire Now
+      </button>
+    </div>
+  </div>
+</section>
+
+
+<style>
+  .perfect-card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.perfect-card-img:hover {
+  transform: scale(1.03);
+}
+
+</style>
+
+
+  <!-- Perfect For More Than Just Birthdays saifi END -->
+
+  <!-- How It Works saifi start -->
+
+  <section class="py-5 position-relative" id="how-it-works">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-dark">How It Works</h2>
+        <p class="text-muted">A simple 3-step process to plan your perfect pizza party!</p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Step 1 -->
+        <div class="col-md-4">
+          <div class="p-4 text-center h-100 border-top border-4 border-danger shadow-sm rounded-4 step-card">
+            <img src="./img/Pick Your Date & Package.png" alt="Step 1" class="step-img mx-auto d-block">
+            <h5 class="fw-semibold">Pick Your Date & Package</h5>
+            <p class="text-muted small">Tell us when and how many guests. We'll get things rolling!</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="col-md-4">
+          <div class="p-4 text-center h-100 border-top border-4 border-warning shadow-sm rounded-4 step-card">
+            <img src="./img/handle.jpg" alt="Step 2" class="step-img mx-auto d-block">
+            <h5 class="fw-semibold">We Handle the Setup</h5>
+            <p class="text-muted small">From seating to serving, our team takes care of everything.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="col-md-4">
+          <div class="p-4 text-center h-100 border-top border-4 border-success shadow-sm rounded-4 step-card">
+            <img src="./img/Enjoy & Celebrate.png" alt="Step 3" class="step-img mx-auto d-block">
+            <h5 class="fw-semibold">Enjoy & Celebrate</h5>
+            <p class="text-muted small">Eat, laugh, and make unforgettable memories with your group!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- How It Works saifi END -->
+
+
+
+  <section class="py-5" style="background: linear-gradient(135deg, #ffd6d0 0%, #ffe7e1 100%);">
+    <h3 class="text-center fw-bold mb-5" style="color: #d6333e;">Special Teen Birthday Perks</h3>
+    <div class="row justify-content-center g-0">
+
+      <!-- Perk 1 -->
+      <div class="col-md-6 col-lg-5">
+        <div class="perk-card d-flex flex-row bg-white rounded-4 shadow-sm border border-danger overflow-hidden"
+          style="height: 200px;">
+          <div class="w-50 p-4 d-flex align-items-center">
+            <div>
+              <h5 class="mb-2 text-danger fw-semibold">Balloon Decoration </h5>
+              <small class="text-muted">To make your party vibrant with colors and fun.</small>
+            </div>
+          </div>
+          <div class="w-50 d-flex align-items-center justify-content-center bg-light">
+            <img src="./img/Balloon Decor.jpg" alt="Balloon"
+              class="img-cover">
+          </div>
+        </div>
+      </div>
+
+      <!-- Perk 2 -->
+      <div class="col-md-6 col-lg-5">
+        <div class="perk-card d-flex flex-row bg-white rounded-4 shadow-sm border border-danger overflow-hidden"
+          style="height: 200px;">
+          <div class="w-50 p-4 d-flex align-items-center">
+            <div>
+              <h5 class="mb-2 text-danger fw-semibold">Cake Available</h5>
+              <small class="text-muted">Delicious custom cakes to celebrate your special day.</small>
+            </div>
+          </div>
+          <div class="w-50 d-flex align-items-center justify-content-center bg-light">
+            <img src="./img/cake.webp" alt="Cake"
+              class="img-cover">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <style>
+    .perk-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .perk-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 20px rgba(214, 51, 62, 0.2);
+    }
+
+    .img-cover {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+
+
+
+
+  <section class="py-5" style="background: #fff0f0;">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5" style="color: #d6333e;">What Our Customers Say</h2>
+      <div class="row justify-content-center g-4">
+
+        <!-- Testimonial 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="testimonial-card p-4 bg-white rounded-4 shadow-sm position-relative">
+            <div
+              class="quote-icon position-absolute top-0 start-0 translate-middle bg-danger text-white rounded-circle d-flex align-items-center justify-content-center"
+              style="width: 45px; height: 45px; font-size: 24px;">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p class="fst-italic fs-5 mb-4">"My 16th birthday here was amazing! Great food, great vibes!"</p>
+            <div class="d-flex align-items-center">
+              <img src="./img/simran.png" alt="Simran" class="rounded-circle me-3"
+                style="width: 60px; height: 60px; object-fit: cover; box-shadow: 0 0 8px rgba(214, 51, 62, 0.4);">
+              <div>
+                <h6 class="mb-0 fw-semibold text-danger">Simran</h6>
+                <small class="text-muted">Ludhiana</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="testimonial-card p-4 bg-white rounded-4 shadow-sm position-relative">
+            <div
+              class="quote-icon position-absolute top-0 start-0 translate-middle bg-danger text-white rounded-circle d-flex align-items-center justify-content-center"
+              style="width: 45px; height: 45px; font-size: 24px;">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p class="fst-italic fs-5 mb-4">"Perfect for kitty parties – good space, amazing food!"</p>
+            <div class="d-flex align-items-center">
+              <img src="./img/neha.jpg" alt="Neha" class="rounded-circle me-3"
+                style="width: 60px; height: 60px; object-fit: cover; box-shadow: 0 0 8px rgba(214, 51, 62, 0.4);">
+              <div>
+                <h6 class="mb-0 fw-semibold text-danger">Neha</h6>
+                <small class="text-muted">Ludhiana</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="testimonial-card p-4 bg-white rounded-4 shadow-sm position-relative">
+            <div
+              class="quote-icon position-absolute top-0 start-0 translate-middle bg-danger text-white rounded-circle d-flex align-items-center justify-content-center"
+              style="width: 45px; height: 45px; font-size: 24px;">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p class="fst-italic fs-5 mb-4">"Perfect for kitty parties – good space, amazing food!"</p>
+            <div class="d-flex align-items-center">
+              <img src="./img/other.webp" alt="Neha" class="rounded-circle me-3"
+                style="width: 60px; height: 60px; object-fit: cover; box-shadow: 0 0 8px rgba(214, 51, 62, 0.4);">
+              <div>
+                <h6 class="mb-0 fw-semibold text-danger">Sana</h6>
+                <small class="text-muted">Ludhiana</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Lead Form SAIFI START -->
+
+  <section class="py-5 pizza-booking-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Book Your Pizza Party Today!</h2>
+        <p class="section-subtitle">Fill the form below and we'll get back to you ASAP to make your event unforgettable!
+        </p>
+      </div>
+
+      <!-- Hidden Form Type for Pizza Booking -->
+      <form class="mx-auto booking-form" id="bookingForm" novalidate>
+        <input type="hidden" name="formType" value="pizzaBookingForm">
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <label for="name" class="form-label custom-label">Name <span class="required">*</span></label>
+            <input type="text" class="form-control custom-input" id="name" placeholder="Your full name" required>
+            <div class="invalid-feedback">Please enter your name.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="phone" class="form-label custom-label">Phone Number <span class="required">*</span></label>
+            <input type="tel" class="form-control custom-input" id="phone" placeholder="+91 9876543210"
+              pattern="[0-9]{10,15}" required>
+            <div class="invalid-feedback">Please enter a valid phone number.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="eventDate" class="form-label custom-label">Date of Event <span class="required">*</span></label>
+            <input type="date" class="form-control custom-input" id="eventDate" required>
+            <div class="invalid-feedback">Please select a valid date.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="guests" class="form-label custom-label">Number of Guests <span class="required">*</span></label>
+            <input type="number" class="form-control custom-input" id="guests" placeholder="10" min="1" required>
+            <div class="invalid-feedback">Please enter the number of guests.</div>
+          </div>
+
+          <div class="col-12">
+            <label for="message" class="form-label custom-label">Message / Additional Requests</label>
+            <textarea class="form-control custom-input" id="message" rows="4"
+              placeholder="Let us know if you have any special requests..."></textarea>
+          </div>
+
+          <div class="col-12 text-center">
+            <button type="submit" class="btn submit-btn">Reserve My Date</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+
+
+  <!-- Lead Form SAIFI END -->
+
+
+  <!-- Location & Contact Section  SAIFI START  -->
+
+  <section class="contact-location-section container py-4">
+    <div class="contact-location-wrapper">
+
+      <!-- Contact Info -->
+      <div class="contact-location-info">
+        <h2> Find Us Here!</h2>
+        <p><strong>Address:</strong> SCO-1, Sec 32A, Chandigarh Road, Ludhiana</p>
+        <p><strong>Phone:</strong> <a href="tel:+91XXXXXXXXXX">+91 XXXXXXXXXX</a></p>
+        <p><strong>Timings:</strong> 11 AM – 11 PM</p>
+      </div>
+
+      <!-- Google Map -->
+      <div class="contact-location-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13757.853106053885!2d75.8546449!3d30.9009659!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a831f4b889cff%3A0x7b46f165bcb7a5f3!2sChandigarh%20Road%2C%20Ludhiana%2C%20Punjab!5e0!3m2!1sen!2sin!4v1690000000000!5m2!1sen!2sin"
+          width="100%" height="300" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Location & Contact Section  SAIFI END  -->
+
+
+  <!-- Footer Banner saifi start -->
+
+  <section class="pizza-footer-cta">
+    <div class="pizza-floating pizza-left">
+      <img src="./img/3D-01.png" alt="Floating Pizza">
+    </div>
+    <div class="pizza-floating pizza-right">
+      <img src="./img/3D-01.png" alt="Floating Pizza">
+    </div>
+
+    <div class="pizza-cta-card">
+      <h2>Your Celebration, <span>Our Pizza Magic!</span></h2>
+      <p>Book now & make your day extra <strong>cheesy</strong> and memorable!</p>
+      <div class="col-12 text-center">
+        <button type="button" class="btn submit-btn" data-bs-toggle="modal" data-bs-target="#partyModal">Reserve Your
+          Hall Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Banner saifi END -->
+
+  <!-- Footer -->
+  <section>
+    <footer class="bg-dark text-light  py-2">
+      <div class="container text-center">
+        <div class="row justify-content-center mb-2">
+          <div class="col-auto">
+            <a href="#" class="text-light me-3" data-bs-toggle="modal" data-bs-target="#aboutModal">About
+              Us</a>
+            <a href="#" class="text-light me-3" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy
+              Policy</a>
+            <a href="#" class="text-light me-3" data-bs-toggle="modal" data-bs-target="#disclaimerModal">Disclaimer</a>
+            <a href="#" class="text-light" data-bs-toggle="modal" data-bs-target="#contactModal">Contact
+              Us</a>
+          </div>
+        </div>
+        <div class="small text-white-50">
+          &copy; 2025. All Rights Reserved By La Pino’z Pizza | Dis By Digics
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- Modals -->
+
+    <!-- About Us Modal -->
+    <div class="modal fade" id="aboutModal" tabindex="-1" aria-labelledby="aboutModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+
+          <div class="modal-header">
+            <h5 class="modal-title" id="aboutModalLabel">About Us</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+
+          <div class="modal-body">
+            <p class="text-decoration-none mb-0">
+              We are pleased to introduce NW Aesthetics as a division of NW Overseas
+
+              NW Aesthetics, a leading distributor of advanced aesthetic solutions. We specialize in
+              providing healthcare professionals, including doctors and clinics, with high-quality
+              skincare products and cutting-edge technologies designed to deliver exceptional results for
+              their patients.
+
+              At NW Aesthetics, our mission is to support doctors by offering reliable, science-backed
+              products that enhance the effectiveness of their treatments. We work exclusively with
+              renowned brands around the Globe.
+
+              We understand the importance of providing doctors with the tools they need to achieve
+              excellent results while ensuring patient safety and satisfaction. Our team is dedicated to
+              offering not only superior products but also the support and resources necessary to
+              integrate these solutions into your practice seamlessly.
+
+              Why Choose NW Aesthetics?
+
+              Professional-Grade Products: We supply products designed specifically for medical
+              professionals to meet the highest standards of care.
+
+              Trusted Partnerships: We collaborate with leading brands in the aesthetics industry to offer
+              proven, effective treatments.
+
+              Comprehensive Support: From product training to ongoing customer support, we provide
+              everything doctors need to succeed.
+
+              Results-Oriented: We focus on delivering products that help doctors achieve visible, lasting
+              results for their patients.
+
+              At NW Aesthetics, we are committed to helping doctors elevate their practices by offering
+              innovative solutions that produce exceptional results. Explore our range of products and
+              discover how we can help you provide the best possible care for your patients.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Privacy Policy Modal -->
+    <div class="modal fade" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title " id="privacyModalLabel">Privacy Policy</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            Privacy Policy content goes here.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Disclaimer Modal -->
+    <div class="modal fade" id="disclaimerModal" tabindex="-1" aria-labelledby="disclaimerModalLabel"
+      aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="disclaimerModalLabel">Disclaimer</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            The information provided on this website is for general informational purposes only. While NW Overseas
+            strives to ensure the accuracy and reliability of the content, we make no representations or warranties of
+            any kind, express or implied, regarding the completeness, accuracy, or reliability of the information
+            contained herein. nwoverseas.com
+
+            NW Overseas shall not be held responsible for any errors or omissions in the content, nor for any losses,
+            injuries, or damages arising from the display or use of this information.
+
+            This website may contain links to external websites that are not provided or maintained by, or in any way
+            affiliated with, NW Overseas. Please note that we do not guarantee the accuracy, relevance, timeliness, or
+            completeness of any information on these external websites. nwoverseas.com + LinkedIn + other sources
+
+            All information on this site is provided "as is" without any guarantees of completeness, accuracy, or
+            timeliness. Any reliance you place on such information is strictly at your own risk.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Us Modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="contactModalLabel">Contact Us</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            Address: La Pino’z Pizza Sector 32A, Ludhiana
+
+            Email: nwoverseasdelhi1@gmail.com
+
+            Tel: +91-xxxxxxxxxx
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- footer section end saifi -->
+
+
+
+
+  <!-- MOBILE_MODE BUTTON -->
+  <div class="mobile-activity d-block d-md-none">
+    <div class="common-btn">
+
+      <a style="
+  background: rgb(68 200 244);
+  border-right:2px solid black;
+  color: #000;
+  " href="tel: +91- 9958494758">Call Us</a>
+
+      <button style="background: #3f4481;" class="modalBtn text-white" data-bs-toggle="modal"
+        data-bs-target="#expertModal" data-formtype="enquireNowBtn">
+        Enquire Now
+      </button>
+
+    </div>
+  </div>
+
+  <style>
+    .mobile-activity {
+      width: 100%;
+      display: block;
+      position: fixed;
+      left: 0;
+      bottom: 0;
+      z-index: 999;
+    }
+
+    .mobile-activity a,
+    .mobile-activity button {
+      border: none;
+      width: 50%;
+      float: left;
+      padding: 9px;
+      display: flex;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      cursor: pointer;
+      color: #000000;
+      background-color: #000;
+      text-transform: uppercase;
+    }
+  </style>
+
+  <!-- MOBILE_MODE BUTTON  END-->
+
+
+  <!-- JavaScript  GOOOGLE SHEET-->
+  <script>
+    function handleFormSubmission(formId, scriptURL, redirectURL) {
+      const form = document.getElementById(formId);
+      if (!form) {
+        console.warn(`Form with ID "${formId}" not found.`);
+        return;
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        // prevent double submits
+        const submitBtn = form.querySelector('[type="submit"]');
+        const originalText = submitBtn ? submitBtn.textContent : null;
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Submitting...';
+        }
+
+        const formData = new FormData(form);
+
+        fetch(scriptURL, {
+          method: 'POST',
+          body: formData,
+          // If your Apps Script is deployed with proper CORS headers,
+          // remove the next line so you can catch real errors:
+          mode: 'no-cors'
+        })
+          .then(() => {
+            window.location.href = redirectURL;
+          })
+          .catch((error) => {
+            console.error('Error:', error);
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = originalText || 'Submit';
+            }
+            alert('Something went wrong. Please try again.');
+          });
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      const scriptURL = 'https://script.google.com/macros/s/AKfycbzN8K4VtJHKoI-s9cWlxqayggnaMQAwAudCR-c3KuI3lpu4X6yZb5orDl51dPBCXeU/exec';
+      const redirectURL = 'thankyou.php';
+
+      // Bind all the forms you want to handle:
+      ['partyForm', 'form1', 'form2'].forEach((id) =>
+        handleFormSubmission(id, scriptURL, redirectURL)
+      );
+    });
+  </script>
+
+
+  <!-- Option 1: Bootstrap Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
